@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio & Project Hub",
+  "description": "Zamonaviy dasturchi portfoliosi: loyihalar yuklash va boshqarish, interaktiv animatsiyalar, professional tajriba va yutuqlar, dark/light rejim hamda aloqa formasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
